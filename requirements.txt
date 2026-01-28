@@ -1,0 +1,10 @@
+google-generativeai
+openai
+pymysql
+sqlalchemy
+python-dotenv
+fastapi
+uvicorn
+streamlit
+sqlparse
+requests
